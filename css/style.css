@@ -1,0 +1,150 @@
+:root {
+    --bg-primary: #0a192f;       /* Deep Navy Blue Background */
+    --bg-secondary: #112240;     /* Rich Navy Card/Navbar Base */
+    --text-main: #ffffff;        /* Pure White */
+    --text-muted: #ccd6f6;       /* Soft Light Blue Text */
+    --accent: #d4af37;           /* Luxury Gold Accent */
+    --accent-hover: #f0c75e;     /* Bright Gold Hover */
+    --card-shadow: 0 10px 25px rgba(0, 0, 0, 0.45),
+                   0 4px 12px rgba(0, 0, 0, 0.3);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-main);
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.bg-navy {
+    background-color: var(--bg-secondary) !important;
+}
+
+.text-gold {
+    color: var(--accent) !important;
+}
+
+.text-light-blue {
+    color: var(--text-muted) !important;
+}
+
+.border-gold {
+    border-color: rgba(212, 175, 55, 0.35) !important;
+}
+
+.btn-gold {
+    background: linear-gradient(135deg, #d4af37, #f0c75e);
+    color: #0a192f !important;
+    font-weight: 700;
+    border: none;
+    transition: var(--transition-smooth);
+}
+
+.btn-gold:hover {
+    background: linear-gradient(135deg, #f0c75e, #d4af37);
+    transform: translateY(-3px);
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.45);
+}
+
+.btn-outline-gold {
+    background-color: transparent;
+    color: var(--accent) !important;
+    border: 1px solid var(--accent);
+    font-weight: 600;
+    transition: var(--transition-smooth);
+}
+
+.btn-outline-gold:hover {
+    background-color: var(--accent);
+    color: var(--bg-primary) !important;
+    transform: translateY(-3px);
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.35);
+}
+
+.form-control-luxury {
+    background-color: #0f2342 !important;
+    border: 1px solid rgba(212, 175, 55, 0.25) !important;
+    color: #ffffff !important;
+    transition: var(--transition-smooth);
+}
+
+.form-control-luxury::placeholder {
+    color: rgba(204, 214, 246, 0.65);
+}
+
+.form-control-luxury:focus {
+    outline: none;
+    background-color: #10284d !important;
+    border-color: var(--accent) !important;
+    box-shadow: 0 0 12px rgba(212, 175, 55, 0.3) !important;
+}
+
+.animate-fade-in {
+    animation: luxuryEntrance 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    opacity: 0;
+}
+
+@keyframes luxuryEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.interactive-card {
+    background: linear-gradient(
+        145deg,
+        rgba(17, 34, 64, 0.95),
+        rgba(10, 25, 47, 0.95)
+    );
+    border: 1px solid rgba(212, 175, 55, 0.12);
+    transition: var(--transition-smooth);
+}
+
+.interactive-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--accent) !important;
+    box-shadow:
+        0 12px 28px rgba(0, 0, 0, 0.4),
+        0 0 20px rgba(212, 175, 55, 0.15);
+}
+
+.navbar,
+.card,
+.modal-content {
+    background-color: var(--bg-secondary);
+    border-color: rgba(212, 175, 55, 0.15);
+}
+
+footer {
+    margin-top: auto;
+    border-top: 1px solid rgba(212, 175, 55, 0.15);
+    background-color: var(--bg-secondary);
+}
+
+/* Luxury Gold Glow */
+.gold-glow {
+    text-shadow:
+        0 0 10px rgba(212, 175, 55, 0.4),
+        0 0 20px rgba(212, 175, 55, 0.2);
+}
+
+/* Premium Hero Section */
+.hero-section {
+    background:
+        radial-gradient(circle at top right,
+            rgba(212, 175, 55, 0.15),
+            transparent 40%),
+        linear-gradient(
+            135deg,
+            #0a192f,
+            #112240
+        );
+}
